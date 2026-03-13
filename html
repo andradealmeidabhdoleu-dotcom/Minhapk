@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mood do Dia</title>
+    <style>
+        body {
+            background-color: #121212; /* Fundo escuro para destacar */
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-content: flex-start;
+            overflow-x: hidden;
+            word-break: break-all;
+            user-select: none; /* Evita selecionar o texto sem querer */
+        }
+
+        .emoji-container {
+            font-size: 3rem; /* Tamanho do emoji */
+            line-height: 1.2;
+            text-align: center;
+        }
+
+        /* Efeito de animação opcional ao passar o mouse */
+        span:hover {
+            transform: scale(1.5) rotate(10deg);
+            display: inline-block;
+            cursor: default;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="emoji-container" id="wall">
+        </div>
+
+    <script>
+        const container = document.getElementById('wall');
+        const emoji = "🖕";
+        // Gera 1000 emojis para garantir que a tela fique cheia
+        container.innerHTML = emoji.repeat(1000);
+    </script>
+</body>
+</html>
+              
